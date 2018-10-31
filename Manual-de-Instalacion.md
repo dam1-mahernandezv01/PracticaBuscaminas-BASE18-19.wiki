@@ -4,6 +4,6 @@ En la carpeta exe del proyecto, tenemos un ejecutable .jar y otro .exe, cualquie
 
 ![Ejecutable Buscaminas](https://preview.ibb.co/mMhdXf/Captura.png)
 
-O descargarlo de directamente de [este enlace](https://github.com/dam1-mahernandezv01/PracticaBuscaminas-BASE18-19/blob/master/exe/buscaminas.exe)
+O descargarlo de directamente de [este enlace](https://github.com/dam1-mahernandezv01/PracticaBuscaminas-BASE18-19/blob/master/exe/buscaminas.exe?raw=true)
 
 ## A jugar!!!
